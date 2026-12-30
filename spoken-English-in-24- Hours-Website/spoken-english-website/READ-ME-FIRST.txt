@@ -1,0 +1,39 @@
+SPOKEN ENGLISH IN 24 HOURS - WEBSITE FILES
+
+SEE IT
+Unzip the folder and double-click index.html.
+
+CHANGE NAME, TEXT, LINKS AND COLOURS
+Open settings.js in Notepad (Windows) or any text editor. Change the words inside the "quotes", save, and refresh the page.
+In Notepad, save with the encoding UTF-8 so that the Telugu stays correct.
+
+CHANGE PICTURES
+Put your picture in the images folder. Write its name in settings.js, for example "images/my-photo.jpg".
+
+CHANGE LESSONS
+Open lessons.js and find the line HOUR 1, HOUR 2 and so on. Change only the words inside the quotes.
+  can     goal of the hour: English, Telugu
+  learn   explanation: English, Telugu
+  rows    sentences: English, pronunciation, Telugu meaning (keep at least 6)
+  build   parts for the sentence builder
+  dlg     conversation: speaker, English, Telugu
+          "voices" says who is "male" and who is "female". Use the same names as the speakers.
+  mist    wrong sentence, right sentence, reason in English, reason in Telugu
+  quiz    question, choices (null = typed answer), correct answer (keep 5 questions)
+          A correct answer must be exactly the same as one of its choices.
+  speak   speaking task: English, Telugu, sentence starters
+Keep a copy of the file before you change it. If the page stays on "Loading", a quote or comma is missing.
+
+PUT IT ONLINE
+Upload everything in this folder to your web hosting, keeping index.html and the images folder together.
+  cPanel hosting: File Manager > public_html > Upload the zip > Extract.
+  To keep your present website, make a new folder such as public_html/english24 and extract it there.
+  The address is then www.yourwebsite.com/english24/
+If index.html is already in a folder, do not replace it unless you want to replace that page.
+
+GOOD TO KNOW
+- Sentences are spoken by the visitor's own phone or browser. Men and women get different voices if the device has both.
+  If one sounds wrong, open the page, go to Repeat, and tap "Change voices".
+- Each learner's progress is saved only in their own browser. There is no login or student database.
+- The font loads from Google Fonts. Without internet the page uses the device's own Telugu font.
+- The Telugu has not yet been checked by a Telugu teacher.
